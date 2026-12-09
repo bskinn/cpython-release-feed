@@ -13,7 +13,7 @@
       <link>https://github.com/bskinn/cpython-release-feed</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:16:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:58:11 +0000</lastBuildDate>
     <item>
       <title>CPython 3.16.0a2</title>
       <link>https://www.python.org/downloads/release/python-3160a2/</link>
@@ -21,6 +21,14 @@
       <author>brian.skinn@gmail.com (Brian Skinn)</author>
       <guid isPermaLink="false">https://github.com/bskinn/cpython-release-feed-3.16.0a2</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CPython 3.15.3</title>
+      <link>https://www.python.org/downloads/release/python-3153/</link>
+      <description>CPython 3.15.3</description>
+      <author>brian.skinn@gmail.com (Brian Skinn)</author>
+      <guid isPermaLink="false">https://github.com/bskinn/cpython-release-feed-3.15.3</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>CPython 3.15.2</title>
@@ -45,6 +53,14 @@
       <author>brian.skinn@gmail.com (Brian Skinn)</author>
       <guid isPermaLink="false">https://github.com/bskinn/cpython-release-feed-3.15.0</guid>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>CPython 3.14.11</title>
+      <link>https://www.python.org/downloads/release/python-31411/</link>
+      <description>CPython 3.14.11</description>
+      <author>brian.skinn@gmail.com (Brian Skinn)</author>
+      <guid isPermaLink="false">https://github.com/bskinn/cpython-release-feed-3.14.11</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>CPython 3.14.10</title>
