@@ -22,7 +22,7 @@ fancycompleter==0.11.1
     # via pdbpp
 feedgen==1.0.0
     # via -r requirements.in
-filelock==4.2.4
+filelock==4.3.0
     # via
     #   python-discovery
     #   tox
